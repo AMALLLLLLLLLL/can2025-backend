@@ -1,0 +1,13 @@
+
+
+pycache/ *.py[cod] *.pyc *.pyo *.pyd
+
+venv/ .env env/ *.env
+
+
+*.log *.cache *.DS_Store
+
+site-packages/
+
+
+dist/ build/ *.egg-info/
